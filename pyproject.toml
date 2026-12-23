@@ -1,0 +1,11 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tensor-illustration"
+version = "0.1.0"
+description = "PyTorch 텐서를 히트맵으로 시각화"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["torch", "matplotlib>=3.6"]
