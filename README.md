@@ -31,8 +31,6 @@ dependencies:
       - git+https://github.com/dev-jake-kim/tensor-illustration.git
 ```
 
-비공개 저장소라서 설치하는 컴퓨터에 GitHub 인증이 필요하다. `gh auth login` 후 `gh auth setup-git`을 실행하면 된다.
-
 ## 사용
 
 ```python
